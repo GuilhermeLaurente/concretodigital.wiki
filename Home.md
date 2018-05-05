@@ -10,4 +10,9 @@ laurenteguilherme@gmail.com
 
 ## Resumo
 
+Este projeto tem como objetivo realizar uma exposição de arte interativa tendo como tema a poesia concreta/visual.
+
 ## Índice
+### A poesia
+### O concreto
+### O digital
