@@ -1,27 +1,16 @@
-
-- Escolher o tema, verificando a adequação aos fóruns. 
-- Verificar pesquisas anteriores que auxiliem a justificar a abordagem (originalidade) a ser proposta. 
-- Coletar informações sobre a natureza e a importância do tema. 
-- Especificar os objetivos, suas limitações sociais, culturais e econômicas. 
-Obs:  Definindo objetivos – O que se quer atingir, alcançar. Aquilo que se deseja desenvolver, propor, no sentido de estabelecer relações e experimentações de proposta em Design. 
-- Realçar estrategicamente as hipóteses da pesquisa. 
-Obs:  Hipóteses -  Modo pelo qual se podem alcançar os objetivos propostos. São suposições elaboradas norteando toda a proposta. As hipóteses devem representar uma atitude de observação, intervenção, experimentação, e sua propositura em Design (atitude reflexiva). As hipóteses serão no final do projeto confirmadas total ou parcialmente, ou redefinidas, questionadas e complementadas, se necessário, para reflexões posteriores. 
-- Os itens acima devem formar e aglutinar uma proposta reflexiva, dotada de caráter próprio e original, de forma a legitimar o tema e seu(s) autor(es). 
-- Sugere-se os fóruns acadêmico-científicos para conhecer linhas de pesquisa em Design. 
-
-
-
-
-
-MODELO EXERCÍCIO (entregue impresso)
-
-Preencher os itens a seguir:
-
-Título do projeto, Descrição, Nome do aluno (a), RA, Identificação dos possíveis orientadores. 
+Título do projeto: Concreto Digital
+Descrição: Exposição de arte interativa sobre a poesia concreta brasileira.(do interior paulista)(Artéria)
+Aluno: Guilherme Domingues Laurente
+R.A.:
+Possível Orientador: Dorival
 
 1 - RESUMO – 5 linhas
 
+
+
 2 - PALAVRAS CHAVE – entre 3 e 5 
+poesia visual, interatividade, arte digital, arduino, processing
+
 
 3 - INTRODUÇÃO E JUSTIFICATIVA – 20 linhas - trata do objeto de estudo da pesquisa. apresenta o “motivo” para que seja desenvolvido. 
 
